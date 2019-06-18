@@ -1,5 +1,5 @@
 # Only build on architectures supported by mongodb in RHEL8
-%global mongodb_arches x86_64 ppc64le aarch64 s390x
+%global mongodb_arches x86_64 ppc64le aarch64 s390x %{arm}
 
 # Fix private-shared-object-provides error
 %{?filter_setup:
@@ -256,6 +256,9 @@ pkill mongod
 
 
 %changelog
+* Tue Jun 18 2019 Johnny Hughes <johnny@centos.org> - 3.6.1-5
+- build on armhfp
+
 * Tue Jun 26 2018 Tomas Orsava <torsava@redhat.com> - 3.6.1-5
 - Fix checking of running mongod - test only open ports (not I-Node number)
 
