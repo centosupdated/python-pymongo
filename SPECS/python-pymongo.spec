@@ -2,7 +2,7 @@
 %bcond_with python36_module
 
 # Only build on architectures supported by mongodb in RHEL8
-%global mongodb_arches x86_64 ppc64le aarch64 s390x %{arm}
+%global mongodb_arches x86_64 ppc64le aarch64 s390x
 
 # Fix private-shared-object-provides error
 %{?filter_setup:
@@ -285,9 +285,6 @@ pkill mongod
 
 
 %changelog
-* Tue Jun 18 2019 Johnny Hughes <johnny@centos.org> - 3.6.1-9
-- build on armhfp
-
 * Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 3.6.1-9
 - Bumping due to problems with modular RPM upgrade path (#1695587)
 - Related: rhbz#1693974
