@@ -2,7 +2,7 @@
 %bcond_with python36_module
 
 # Only build on architectures supported by mongodb in RHEL8
-%global mongodb_arches x86_64 ppc64le aarch64 s390x
+%global mongodb_arches x86_64 ppc64le aarch64 s390x %{arm}
 
 # Fix private-shared-object-provides error
 %{?filter_setup:
