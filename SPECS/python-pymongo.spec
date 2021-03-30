@@ -21,8 +21,8 @@
 %endif
 
 Name:           python-pymongo
-Version:        3.6.1
-Release:        11%{?dist}
+Version:        3.7.0
+Release:        1%{?dist}
 
 # All code is ASL 2.0 except bson/time64*.{c,h} which is MIT
 License:        ASL 2.0 and MIT
@@ -285,6 +285,11 @@ pkill mongod
 
 
 %changelog
+* Fri Oct 09 2020 Lukas Javorsky <ljavorsk@redhat.com> - 3.7.0-1
+- Rebase to 3.7.0
+- Includes new SCRAM-SHA-256 authentication
+  Resolves: rhbz#1879852
+
 * Fri Jun 07 2019 Tomas Orsava <torsava@redhat.com> - 3.6.1-11
 - Fix unversioned python macro that's causing a FTBFS
 - Related: rhbz#1678920
